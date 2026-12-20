@@ -66,6 +66,10 @@ These five rows show the two featured players. The full sample covers both sides
 
 In a separate check, we compared 25 modern players at the 2026 Olympiad. Lower ACPL identified the higher-ranked player in **61 of 156** cross-group pairs. [See all 177 games, the rules and the calculation](olympiad/README.md).
 
+## Does the length of a game matter?
+
+[Compare twelve ways of handling openings and long games](LENGTH.md). Stopping after move 60 keeps all 148 games and reverses the order of the two pooled averages. The two key positions survive that change.
+
 ## In the documentary
 
 [Film sources, timestamps and credits](ARCHIVE.md) include the 1935 interview, the resignation letter and the clock for the decisive move in Oslo.
