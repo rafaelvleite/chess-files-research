@@ -66,6 +66,10 @@ These five rows show the two featured players. The full sample covers both sides
 
 In a separate check, we compared 25 modern players at the 2026 Olympiad. Lower ACPL identified the higher-ranked player in **61 of 156** cross-group pairs. [See all 177 games, the rules and the calculation](olympiad/README.md).
 
+## In the documentary
+
+[Film sources, timestamps and credits](ARCHIVE.md) include the 1935 interview, the resignation letter and the clock for the decisive move in Oslo.
+
 ## Check our work
 
 Open [the method and sources](METHOD.md) or run the following from this folder with Python 3.10 or later. The first check works offline with the standard library.

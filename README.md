@@ -8,4 +8,6 @@ We looked at 148 classical games played between 1921 and 2026. The largest mista
 
 [Try the two positions](capablanca/README.md#try-it-yourself) · [Browse the results](capablanca/data/summary.csv) · [Check the method and sources](capablanca/METHOD.md)
 
+We then tested the measure on [177 separate Olympiad games](capablanca/olympiad/README.md). Together the two samples cover 325 games and 15,068 decisions. [Film sources and timestamps](capablanca/ARCHIVE.md)
+
 This is an exploratory comparison. We welcome corrections with the game ID, move number and a source or a reproducible line.
