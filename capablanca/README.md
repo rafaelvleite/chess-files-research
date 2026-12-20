@@ -62,6 +62,10 @@ These five rows show the two featured players. The full sample covers both sides
 
 [All players and sensitivity tests](data/summary.csv) · [Game records](data/games.csv) · [Every decision at 80,000 nodes](data/decisions-80000.csv) · [20,000 nodes](data/decisions-20000.csv)
 
+## Could the same test spot a top-20 player?
+
+In a separate check, we compared 25 modern players at the 2026 Olympiad. Lower ACPL identified the higher-ranked player in **61 of 156** cross-group pairs. [See all 177 games, the rules and the calculation](olympiad/README.md).
+
 ## Check our work
 
 Open [the method and sources](METHOD.md) or run the following from this folder with Python 3.10 or later. The first check works offline with the standard library.
