@@ -1,0 +1,60 @@
+[
+  {
+    "player": "Capablanca",
+    "year": 1927,
+    "round": "27",
+    "engine": "Stockfish 17.1",
+    "position": "6r1/1p3r1k/p1p1R1Rp/8/P3QP2/6P1/1P4P1/2q2K2 w - - 2 38",
+    "played": "38. Kf2 Qd2+",
+    "result": "1/2-1/2",
+    "analysis": [
+      {
+        "move": "Ke2",
+        "depth": 24,
+        "score": "+678",
+        "line": "38. Ke2 Qxb2+ 39. Kf3 Qc3+ 40. Kg4 Kh8 41. Kh3 Rxg6 42. Rxg6 Qc5"
+      },
+      {
+        "move": "Kf2",
+        "depth": 24,
+        "score": "0",
+        "line": "38. Kf2 Qd2+ 39. Kf3 Qd1+ 40. Kf2"
+      },
+      {
+        "move": "Qe1",
+        "depth": 24,
+        "score": "-515",
+        "line": "38. Qe1 Qxe1+ 39. Rxe1 Rxg6 40. Kf2 c5 41. Rc1 Rb6 42. Rxc5 Rxb2+"
+      }
+    ]
+  },
+  {
+    "player": "Carlsen",
+    "year": 2026,
+    "round": "8.2",
+    "engine": "Stockfish 17.1",
+    "position": "8/6k1/3Q2bp/3p3p/1p5P/1Bq1K1P1/P7/8 w - - 8 48",
+    "played": "48. Kf4 Qd4+ 49. Kf3 Qd3+ 50. Kf2 Qd2+",
+    "result": "0-1",
+    "analysis": [
+      {
+        "move": "Ke2",
+        "depth": 24,
+        "score": "0",
+        "line": "48. Ke2 Qd3+ 49. Ke1 Qe4+ 50. Kd1 Qd4+ 51. Ke1"
+      },
+      {
+        "move": "Kf4",
+        "depth": 24,
+        "score": "#-7",
+        "line": "48. Kf4 Qd4+ 49. Kf3 Qd3+ 50. Kf2 Qd2+ 51. Kf1 Bd3+ 52. Kg1 Qe1+"
+      },
+      {
+        "move": "Kf2",
+        "depth": 24,
+        "score": "#-5",
+        "line": "48. Kf2 Qd2+ 49. Kf1 Bd3+ 50. Kg1 Qe1+ 51. Kh2 Qf2+ 52. Kh3 Bf1#"
+      }
+    ]
+  }
+]
