@@ -2,6 +2,12 @@
 
 These are the numbers behind the stories on [Chess Files](https://www.youtube.com/@ChessFilesTV). You can inspect the evidence, try the positions and reproduce our calculations.
 
+## [When Kasparov Took On the Internet](kasparov/README.md)
+
+Could a delayed email have changed the result? Try the same pawn push one turn apart. Check 798 legal choices across 38 endgame positions, including the move recommended by Irina Krush.
+
+[Try the positions](kasparov/README.md#try-it-before-you-read-the-answer) · [Inspect the results](kasparov/positions.csv) · [Run the checks](kasparov/verify.py)
+
 ## [Could Capablanca survive modern chess?](capablanca/README.md)
 
 We looked at 148 classical games played between 1921 and 2026. The largest mistakes we found for José Raúl Capablanca and Magnus Carlsen shared a remarkable detail.

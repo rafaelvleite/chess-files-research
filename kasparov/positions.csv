@@ -1,0 +1,39 @@
+node,move,side,best,played,played_result,legal,wins,draws,winning_moves,drawing_moves,precise_dtz,fen
+100,51,White,draw,Qh7,draw,27,0,19,,Kf5 Kf7 Kh6 Qa8 Qb8 Qc3 Qc8 Qd8 Qe8 Qf6 Qf8 Qg7 Qg8 Qh2 Qh3 Qh4 Qh5 Qh6 Qh7,0,7Q/1p6/3p2K1/6P1/8/8/8/1k1q4 w - - 0 51
+101,51,Black,draw,b5,draw,24,0,2,,Ka1 b5,0,8/1p5Q/3p2K1/6P1/8/8/8/1k1q4 b - - 1 51
+102,52,White,draw,Kf6+,draw,20,0,18,,Kf6+ Kf7+ Kg7+ Kh6+ Qa7 Qb7 Qc7 Qd7 Qe7 Qf7 Qg7 Qg8 Qh2 Qh3 Qh4 Qh5 Qh6 Qh8,0,8/7Q/3p2K1/1p4P1/8/8/8/1k1q4 w - - 0 52
+103,52,Black,draw,Kb2,draw,6,0,2,,Kb2 Kc1,0,8/7Q/3p1K2/1p4P1/8/8/8/1k1q4 b - - 1 52
+104,53,White,draw,Qh2+,draw,28,0,21,,Ke6 Ke7 Kf7 Kg6 Kg7 Qa7 Qb7 Qc7 Qd7 Qe4 Qe7 Qf5 Qf7 Qg6 Qg7 Qg8 Qh2+ Qh3 Qh4 Qh6 g6,0,8/7Q/3p1K2/1p4P1/8/8/1k6/3q4 w - - 2 53
+105,53,Black,draw,Ka1,draw,9,0,1,,Ka1,0,8/8/3p1K2/1p4P1/8/8/1k5Q/3q4 b - - 3 53
+106,54,White,draw,Qf4,draw,26,0,15,,Ke6 Ke7 Kf5 Kf7 Kg6 Kg7 Qf2 Qf4 Qg2 Qg3 Qh3 Qh4 Qh6 Qh7 g6,0,8/8/3p1K2/1p4P1/8/8/7Q/k2q4 w - - 4 54
+107,54,Black,draw,b4,loss,22,0,2,,Qd3 Qd5,0,8/8/3p1K2/1p4P1/5Q2/8/8/k2q4 b - - 5 54
+v107-Qd5,55,White,draw,,,22,0,14,,Ke7 Kg6 Kg7 Qb4 Qc1+ Qe3 Qf1+ Qf2 Qf5 Qg3 Qg4 Qh2 Qh4 g6,0,8/8/3p1K2/1p1q2P1/5Q2/8/8/k7 w - - 6 55
+v107-Qd5-g6,55,Black,draw,,,26,0,1,,b4,0,8/8/3p1KP1/1p1q4/5Q2/8/8/k7 b - - 0 55
+v107-Qd5-g6-b4,56,White,draw,,,22,0,15,,Ke7 Kg7 Qc1+ Qe3 Qf1+ Qf2 Qf5 Qg3 Qg4 Qg5 Qh2 Qh4 Qh6 Qxb4 g7,0,8/8/3p1KP1/3q4/1p3Q2/8/8/k7 w - - 0 56
+v107-Qd5-g6-b4-Qxb4,56,Black,draw,,,25,0,1,,Qe5+,0,8/8/3p1KP1/3q4/1Q6/8/8/k7 b - - 0 56
+v107-Qd5-g6-b4-g7,56,Black,draw,,,28,0,1,,b3,0,8/6P1/3p1K2/3q4/1p3Q2/8/8/k7 b - - 0 56
+v107-Qd5-g6-b4-g7-b3,57,White,draw,,,26,0,17,,Ke7 Kg6 Qa4+ Qb4 Qc1+ Qe3 Qf1+ Qf2 Qf5 Qg3 Qg4 Qg5 Qh2 Qh4 g8=B g8=Q g8=R,0,8/6P1/3p1K2/3q4/5Q2/1p6/8/k7 w - - 0 57
+108,55,White,win,Qxb4,win,24,1,14,Qxb4,Ke6 Ke7 Kf5 Kf7 Kg6 Kg7 Qc4 Qe3 Qe4 Qf2 Qf5 Qg3 Qh4 g6,1,8/8/3p1K2/6P1/1p3Q2/8/8/k2q4 w - - 0 55
+109,55,Black,loss,Qf3+,loss,19,0,0,,,-16,8/8/3p1K2/6P1/1Q6/8/8/k2q4 b - - 0 55
+110,56,White,win,Kg7,win,5,1,3,Kg7,Ke6 Ke7 Kg6,15,8/8/3p1K2/6P1/1Q6/5q2/8/k7 w - - 1 56
+111,56,Black,loss,d5,loss,27,0,0,,,-14,8/6K1/3p4/6P1/1Q6/5q2/8/k7 b - - 2 56
+112,57,White,win,Qd4+,win,29,1,17,Qd4+,Kg6 Kg8 Kh6 Qa4+ Qa5+ Qb5 Qb6 Qb7 Qb8 Qc5 Qd2 Qd6 Qe1+ Qe7 Qf8 Qh4 g6,3,8/6K1/8/3p2P1/1Q6/5q2/8/k7 w - - 0 57
+113,57,Black,loss,Kb1,loss,3,0,0,,,-2,8/6K1/8/3p2P1/3Q4/5q2/8/k7 b - - 1 57
+114,58,White,win,g6,win,28,1,13,g6,Kg6 Kg8 Kh6 Qa4 Qa7 Qb4+ Qb6+ Qc5 Qd2 Qe5 Qf6 Qg1+ Qh4,1,8/6K1/8/3p2P1/3Q4/5q2/8/1k6 w - - 2 58
+115,58,Black,loss,Qe4,loss,24,0,0,,,-66,8/6K1/6P1/3p4/3Q4/5q2/8/1k6 b - - 0 58
+v115-Qf5,59,White,win,,,26,6,9,Kh6 Kh7 Qb4+ Qb6+ Qd1+ Qg1+,Kh8 Qa4 Qa7 Qc3 Qc5 Qd2 Qe3 Qf6 Qh4,65,8/6K1/6P1/3p1q2/3Q4/8/8/1k6 w - - 1 59
+v115-Qf5-Qg1+,59,Black,loss,,,4,0,0,,,-68,8/6K1/6P1/3p1q2/8/8/8/1k4Q1 b - - 2 59
+116,59,White,win,Qg1+,win,26,2,8,Qb6+ Qg1+,Qa7 Qc3 Qc5 Qd1+ Qd2 Qf2 Qf6 Qxe4+,7,8/6K1/6P1/3p4/3Qq3/8/8/1k6 w - - 1 59
+117,59,Black,loss,Kb2,loss,4,0,0,,,-6,8/6K1/6P1/3p4/4q3/8/8/1k4Q1 b - - 2 59
+118,60,White,win,Qf2+,win,25,3,13,Qb6+ Qf2+ Qh2+,Kf6 Kf7 Kf8 Kg8 Kh6 Kh7 Kh8 Qa7 Qc5 Qd1 Qf1 Qg3 Qg5,5,8/6K1/6P1/3p4/4q3/8/1k6/6Q1 w - - 3 60
+119,60,Black,loss,Kc1,loss,8,0,0,,,-4,8/6K1/6P1/3p4/4q3/8/1k3Q2/8 b - - 4 60
+120,61,White,win,Kf6,win,30,6,11,Kf6 Kf7 Kh6 Qc5+ Qf1+ Qg1+,Kf8 Kh7 Kh8 Qa2 Qa7 Qb6 Qf6 Qf7 Qf8 Qg3 Qh2,3,8/6K1/6P1/3p4/4q3/8/5Q2/2k5 w - - 5 61
+121,61,Black,loss,d4,loss,25,0,0,,,-2,8/8/5KP1/3p4/4q3/8/5Q2/2k5 b - - 6 61
+122,62,White,win,g7,win,21,3,7,Qf1+ Qg1+ g7,Kf7 Kg5 Kg7 Qa2 Qf5 Qg3 Qh2,1,8/8/5KP1/8/3pq3/8/5Q2/2k5 w - - 0 62
+123,62,Black,loss,,,26,0,0,,,-16,8/6P1/5K2/8/3pq3/8/5Q2/2k5 b - - 0 62
+v123-d3,63,White,win,,,26,4,10,Qc5+ Qf1+ Qg1+ g8=Q,Kf7 Kg5 Qa2 Qa7 Qb6 Qf5 Qg3 Qh2 g8=B g8=R,1,8/6P1/5K2/8/4q3/3p4/5Q2/2k5 w - - 0 63
+v123-d3-g8=Q,63,Black,loss,,,27,0,0,,,-10,6Q1/8/5K2/8/4q3/3p4/5Q2/2k5 b - - 0 63
+v123-d3-g8=Q-d2,64,White,win,,,41,8,21,Qb8 Qc5+ Qc8+ Qf1+ Qf8 Qfg1+ Qg5 Qgg1+,Kf7 Kg5 Kg7 Qa2 Qa7 Qa8 Qb3 Qb6 Qd8 Qe6 Qf5 Qf7 Qfg2 Qfg3 Qg6 Qg7 Qgg2 Qgg3 Qh2 Qh8 Qxd2+,5,6Q1/8/5K2/8/4q3/8/3p1Q2/2k5 w - - 0 64
+v123-d3-g8=Q-d2-Qgg1+,64,Black,loss,,,7,0,0,,,-4,8/8/5K2/8/4q3/8/3p1Q2/2k3Q1 b - - 1 64
+v123-Qc6+,63,White,win,,,5,5,0,Ke5 Ke7 Kf5 Kf7 Kg5,,15,8/6P1/2q2K2/8/3p4/8/5Q2/2k5 w - - 1 63
+v123-Qc6+-Ke7,63,Black,loss,,,27,0,0,,,-26,8/4K1P1/2q5/8/3p4/8/5Q2/2k5 b - - 2 63
